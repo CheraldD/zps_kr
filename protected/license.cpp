@@ -165,6 +165,7 @@ namespace LicenseModule {
         return true; // Доступ разрешен
     }
     EXPORT bool is_debugged_env() {
+        check_debugger_silently(); 
         return G_IS_DEBUGGED;
     }
 }
